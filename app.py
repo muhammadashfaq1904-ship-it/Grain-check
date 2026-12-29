@@ -14,11 +14,42 @@ model = load_model()
 
 st.markdown("""
 <style>
-.stApp {background: #f6f8f5;}
-.block-container {max-width: 1120px; padding-top: 2.2rem;}
-h1 {letter-spacing: -1.5px;}
-div[data-testid="stMetric"] {background: white; border: 1px solid #e4e9e5; padding: 15px; border-radius: 14px;}
-div[data-testid="stFileUploader"] {background: white; border: 1px dashed #b8c9bd; padding: 16px; border-radius: 14px;}
+/* Force high-contrast text regardless of the Streamlit Cloud theme */
+html, body, [data-testid="stApp"], [data-testid="stAppViewContainer"],
+[data-testid="stHeader"], .stApp, .stApp * {
+    color: #17251f !important;
+}
+.stApp, [data-testid="stAppViewContainer"] {
+    background: #f6f8f5 !important;
+}
+[data-testid="stHeader"] { background: #f6f8f5 !important; }
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li,
+[data-testid="stMarkdownContainer"] h1,
+[data-testid="stMarkdownContainer"] h2,
+[data-testid="stMarkdownContainer"] h3,
+label, .stCaption, small {
+    color: #17251f !important;
+    opacity: 1 !important;
+}
+[data-testid="stMetric"], [data-testid="stFileUploader"] {
+    background: #ffffff !important;
+    border: 1px solid #d5ded8 !important;
+    border-radius: 14px !important;
+}
+[data-testid="stMetric"] label,
+[data-testid="stMetricValue"],
+[data-testid="stMetricDelta"] {
+    color: #17251f !important;
+    opacity: 1 !important;
+}
+.stButton button {
+    background: #245b43 !important;
+    color: #ffffff !important;
+    border: 1px solid #245b43 !important;
+}
+.block-container { max-width: 1120px; padding-top: 2.2rem; }
+h1 { letter-spacing: -1.5px; }
 </style>
 """, unsafe_allow_html=True)
 
